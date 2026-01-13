@@ -1,0 +1,45 @@
+{
+  "name": "@ethanatchley/ltk-sdk",
+  "version": "1.0.0",
+  "description": "LTK (LikeToKnow.it / RewardStyle) API SDK for TypeScript/JavaScript - Framework-agnostic integration for affiliate data",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "module": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "docs"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ltk",
+    "liketoknowit",
+    "rewardstyle",
+    "affiliate",
+    "api",
+    "sdk",
+    "typescript"
+  ],
+  "author": "Ethan Atchley",
+  "license": "MIT",
+  "dependencies": {
+    "jwt-decode": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.5.3"
+  },
+  "peerDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ethanatchley/ltk-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ethanatchley/ltk-sdk/issues"
+  },
+  "homepage": "https://github.com/ethanatchley/ltk-sdk#readme"
+}
